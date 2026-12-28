@@ -1,0 +1,148 @@
+{
+  "version": "5eac4093",
+  "samples": {
+    "generated": 1040,
+    "real": 1356
+  },
+  "targets": {
+    "mrbeast": {
+      "bias": -3.8887,
+      "weights": {
+        "relation.creatorFocus": 6.7193,
+        "relation.creatorOffer": 8.0745,
+        "concept.mrbeast": 5.5581,
+        "layout.socialPost": 2.5212,
+        "visual.scenery": -0.4432,
+        "visual.ordinaryChart": -0.2203
+      },
+      "scale": [
+        1.9645,
+        -0.0326
+      ]
+    },
+    "trading": {
+      "bias": -3.8087,
+      "weights": {
+        "relation.marketScreen": 5.2865,
+        "relation.marketTopic": 5.195,
+        "concept.trading": 4.0902,
+        "concept.crypto": 1.0571,
+        "look.trading": 3.7728,
+        "layout.candles": 1.9545,
+        "layout.tradingDashboard": 3.2805,
+        "layout.priceAxis": 3.0177,
+        "visual.tradingDashboard": 3.8262,
+        "visual.investmentPromo": 1.0758,
+        "context.benign": -1.2188,
+        "visual.receipt": -0.3,
+        "visual.scenery": -1.0247,
+        "visual.people": -0.6787
+      },
+      "scale": [
+        1.4568,
+        -0.0856
+      ]
+    },
+    "promotion": {
+      "bias": -2.6194,
+      "weights": {
+        "relation.codeForReward": 5.9437,
+        "relation.registerForReward": 4.9534,
+        "relation.guaranteedProfit": 4.8307,
+        "relation.casinoOffer": 2.5272,
+        "relation.marketOffer": 4.9918,
+        "relation.celebrityMarket": 3.1434,
+        "relation.celebrityGiveaway": 2.3625,
+        "relation.codeScan": 4.7808,
+        "concept.trading": 2.3026,
+        "visual.cryptoPromo": 1.913,
+        "visual.investmentPromo": 3.4098,
+        "visual.celebrityGiveaway": 0.1022,
+        "context.benign": -1.8768,
+        "visual.gaming": -0.3412,
+        "visual.scenery": -1.4183
+      },
+      "scale": [
+        1.413,
+        -0.4994
+      ]
+    },
+    "transaction": {
+      "bias": -2.2706,
+      "weights": {
+        "relation.withdrawalScreen": 3.5911,
+        "relation.blockedWithdrawal": 4.5981,
+        "relation.transactionScreen": 3.777,
+        "relation.walletScreen": 3.2744,
+        "concept.transaction": 3.9673,
+        "concept.withdrawal": 2.2909,
+        "visual.withdrawal": 1.3827,
+        "visual.wallet": 0.6211,
+        "visual.payment": 0.799,
+        "layout.confirmation": 1.5282,
+        "context.benign": -4.4795,
+        "visual.code": -0.5016,
+        "visual.gaming": -1.0775,
+        "visual.scenery": -1.9597,
+        "visual.chat": -0.2051
+      },
+      "scale": [
+        1.1781,
+        -0.1141
+      ]
+    },
+    "giveaway": {
+      "bias": -2.5176,
+      "weights": {
+        "relation.celebrityGiveaway": 4.9502,
+        "relation.prizeNotice": 6.0201,
+        "relation.registerForReward": 4.7118,
+        "relation.codeForReward": 4.484,
+        "relation.codeScan": 5.473,
+        "concept.giveaway": 3.841,
+        "visual.celebrityGiveaway": 1.8872,
+        "context.benign": -1.63,
+        "visual.code": -0.4302,
+        "visual.gaming": -1.3677,
+        "visual.scenery": -1.2576
+      },
+      "scale": [
+        1.0538,
+        -1.2932
+      ]
+    },
+    "scam": {
+      "bias": -2.4727,
+      "weights": {
+        "relation.celebrityGiveaway": 0.9501,
+        "relation.celebrityMarket": 1.6565,
+        "relation.celebrityLure": 2.5149,
+        "relation.codeForReward": 3.9575,
+        "relation.registerForReward": 3.9025,
+        "relation.guaranteedProfit": 4.3891,
+        "relation.casinoOffer": 4.2028,
+        "relation.prizeNotice": 3.2916,
+        "relation.blockedWithdrawal": 5.1846,
+        "relation.transactionLure": 5.0528,
+        "relation.codeScan": 3.1723,
+        "concept.campaign": 3.7748,
+        "concept.casino": 3.4703,
+        "concept.promoCode": 2.6618,
+        "context.website": 0.62,
+        "qr.finance": 2.0667,
+        "look.campaign": 2.1986,
+        "visual.withdrawal": 0.1647,
+        "context.benign": -1.6352,
+        "visual.receipt": -0.4271,
+        "visual.code": -0.8323,
+        "visual.gaming": -1.3161,
+        "visual.scenery": -1.6723,
+        "visual.people": -1.1701
+      },
+      "scale": [
+        2.1181,
+        1.3359
+      ]
+    }
+  }
+}

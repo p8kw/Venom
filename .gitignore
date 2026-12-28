@@ -1,0 +1,24 @@
+# Private: token, database, downloaded models
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pem
+*.key
+
+# Installed with "npm install"
+node_modules/
+
+# Local results and logs
+*.log
+*.jsonl
+
+# Files of the operating system and of editors
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
