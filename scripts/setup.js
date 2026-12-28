@@ -50,7 +50,7 @@ async function download({ name, url, sha256, bytes }) {
 }
 
 async function installModels() {
-  await mkdir(path.dirname(modelPath('')), { recursive: true });
+  await mkdir(modelPath(''), { recursive: true });
   for (const model of Object.values(models).flat()) {
     if (await inspectModel(model) === 'valid') {
       console.log(`${model.name} is verified`);
